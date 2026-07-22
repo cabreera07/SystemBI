@@ -62,6 +62,7 @@
           <a href="#home">Inicio</a>
           <a href="#services">Servicios</a>
           <a href="#demo">Demo</a>
+          <a href="#reservas">Reservas</a>
           <a href="#contact">Contacto</a>
         </nav>
 
@@ -364,6 +365,78 @@
         </div>
       </section>
 
+      <!-- Reservas -->
+      <section class="section section--reservas" id="reservas">
+        <div class="container reservas__grid">
+          <div class="reservas__intro">
+            <p class="eyebrow">Reservas</p>
+            <h2>Agenda una sesión de consultoría con Google Calendar.</h2>
+            <p>
+              Este módulo valida disponibilidad local, muestra conflictos de forma clara y prepara el flujo para crear eventos con Google Calendar cuando tengas OAuth2 activo.
+            </p>
+            <ul class="reservas__list">
+              <li>Validación de horarios, fechas y campos obligatorios.</li>
+              <li>Bloqueo de reservas duplicadas con mensaje de alternativa.</li>
+              <li>Guía para conectar Calendar API con credenciales de Google Cloud.</li>
+            </ul>
+          </div>
+
+          <form class="reservation-form" novalidate>
+            <div class="field-group">
+              <label for="reservation-name">Nombre</label>
+              <input id="reservation-name" name="reservation-name" type="text" autocomplete="name" required aria-describedby="reservation-name-error" />
+              <p class="field-error" id="reservation-name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="reservation-email">Correo</label>
+              <input id="reservation-email" name="reservation-email" type="email" autocomplete="email" required aria-describedby="reservation-email-error" />
+              <p class="field-error" id="reservation-email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group field-group--inline">
+              <div>
+                <label for="reservation-date">Fecha</label>
+                <input id="reservation-date" name="reservation-date" type="date" required aria-describedby="reservation-date-error" />
+                <p class="field-error" id="reservation-date-error" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="reservation-time">Hora</label>
+                <input id="reservation-time" name="reservation-time" type="time" required aria-describedby="reservation-time-error" />
+                <p class="field-error" id="reservation-time-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="reservation-service">Tipo de sesión</label>
+              <select id="reservation-service" name="reservation-service" required aria-describedby="reservation-service-error">
+                <option value="">Selecciona una opción</option>
+                <option value="Diagnóstico inicial">Diagnóstico inicial</option>
+                <option value="Implementación rápida">Implementación rápida</option>
+                <option value="Estrategia de producto">Estrategia de producto</option>
+              </select>
+              <p class="field-error" id="reservation-service-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="reservation-notes">Notas</label>
+              <textarea id="reservation-notes" name="reservation-notes" rows="4" aria-describedby="reservation-notes-error"></textarea>
+              <p class="field-error" id="reservation-notes-error" aria-live="polite"></p>
+            </div>
+
+            <button class="button button--primary reservation-form__submit" type="submit">
+              <span class="reservation-submit-label">Solicitar reserva</span>
+              <span class="reservation-submit-spinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="reservation__hint">
+              Si aún no tienes OAuth2 configurado, el formulario se guardará localmente y te indicará los pasos para conectar Google Calendar.
+            </p>
+            <p class="reservation-status" id="reservation-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
       <!-- Contacto -->
       <section class="section section--contact" id="contact">
         <div class="container contact__grid">
@@ -426,6 +499,7 @@
         <div class="footer__links">
           <a href="#services">Servicios</a>
           <a href="#demo">Demo</a>
+          <a href="#reservas">Reservas</a>
           <a href="#contact">Contacto</a>
         </div>
         <div class="footer__socials" aria-label="Redes sociales">

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrandName | Tecnología que se mueve contigo</title>
+    <meta
+      name="description"
+      content="Landing page tecnológica minimalista, fluida y dinámica para productos modernos."
+    />
+    <meta property="og:title" content="BrandName | Tecnología que se mueve contigo" />
+    <meta
+      property="og:description"
+      content="Una experiencia visual moderna para productos digitales y equipos ambiciosos."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630' viewBox='0 0 1200 630'%3E%3Crect width='1200' height='630' rx='40' fill='%230A84FF'/%3E%3Cpath d='M220 470C340 350 470 300 620 340C720 366 874 430 980 286' stroke='%23FFFFFF' stroke-width='18' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='268' cy='242' r='70' fill='%231ABC9C'/%3E%3Ccircle cx='936' cy='210' r='58' fill='rgba(255,255,255,0.3)'/%3E%3C/svg%3E"
+    />
+    <meta name="theme-color" content="#0A84FF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "BrandName",
+        "url": "https://example.com",
+        "logo": "https://example.com/logo.svg",
+        "sameAs": ["https://www.linkedin.com"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <header class="site-header">
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="BrandName inicio">
+          <svg class="brand__mark" viewBox="0 0 120 32" role="img" aria-label="BrandName">
+            <rect x="2" y="2" width="28" height="28" rx="8" fill="currentColor" opacity="0.95"></rect>
+            <path d="M10 10h12v12H10z" fill="#ffffff"></path>
+            <path d="M44 9h10l-6 14h-10z" fill="currentColor"></path>
+            <text x="62" y="20" class="brand__text">BrandName</text>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+          <a href="#home">Inicio</a>
+          <a href="#services">Servicios</a>
+          <a href="#demo">Demo</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+
+        <div class="header__actions">
+          <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar tema">
+            <span class="theme-toggle__icon">☀️</span>
+          </button>
+          <a class="button button--primary header__cta" href="#contact">Empieza ahora</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow">Tecnología de alto impacto • despliegue ágil</p>
+            <h1>Tu producto digital, más rápido, más claro, más escalable.</h1>
+            <p class="hero__subtitle">
+              Diseñamos experiencias que convierten atención en accionabilidad con automatización,
+              claridad visual y una base sólida para crecer.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary hero__cta hero__cta--primary" href="#contact">Comenzar ahora</a>
+              <a class="button button--ghost hero__cta" href="#demo">Ver demo</a>
+            </div>
+            <ul class="hero__highlights" aria-label="Beneficios clave">
+              <li>Implementación en 2 semanas</li>
+              <li>Soporte 24/7</li>
+              <li>Seguridad SOC2-ready</li>
+            </ul>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <svg viewBox="0 0 520 520" class="hero__svg">
+              <defs>
+                <linearGradient id="heroGradient" x1="0%" x2="100%" y1="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"></stop>
+                  <stop offset="100%" stop-color="#dceffe" stop-opacity="0.85"></stop>
+                </linearGradient>
+              </defs>
+              <circle cx="260" cy="260" r="220" fill="url(#heroGradient)"></circle>
+              <path class="hero__orb hero__orb--one" d="M180 180c30-50 103-86 157-37 46 41 60 126 7 173-51 45-132 48-177-6-38-45-35-118 13-130Z"></path>
+              <path class="hero__orb hero__orb--two" d="M274 146c44 19 73 68 72 116-1 34-18 71-48 88-40 23-94 22-127-24-32-43-25-111 28-144 24-16 48-25 75-36Z"></path>
+              <path class="hero__ring" d="M260 92c92 0 168 76 168 168S352 428 260 428 92 352 92 260 168 92 260 92Z"></path>
+              <path class="hero__line" d="M150 304h120"></path>
+              <path class="hero__line" d="M240 240h126"></path>
+              <path class="hero__line" d="M188 366h156"></path>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servicios -->
+      <section class="section section--services" id="services">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Servicios</p>
+            <h2>Soluciones enfocadas en resultados medibles.</h2>
+            <p>Diseño, producto y automatización unidos para acelerar tu operación.</p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card" aria-labelledby="service-1-title" tabindex="0">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                  <rect x="8" y="10" width="48" height="36" rx="10" fill="currentColor" opacity="0.18"></rect>
+                  <path d="M18 24h28M18 32h16" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <h3 id="service-1-title">Arquitectura digital</h3>
+              <p>Mapeamos flujos, experiencia y rendimiento para lanzar con claridad.</p>
+            </article>
+
+            <article class="service-card" aria-labelledby="service-2-title" tabindex="0">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                  <path d="M16 42V24l16-8 16 8v18l-16 8-16-8Z" fill="currentColor" opacity="0.2"></path>
+                  <path d="M20 24l12-6 12 6M20 40l12 6 12-6" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <h3 id="service-2-title">Automatización inteligente</h3>
+              <p>Reducimos tareas manuales y liberamos tiempo para decisiones de alto valor.</p>
+            </article>
+
+            <article class="service-card" aria-labelledby="service-3-title" tabindex="0">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                  <circle cx="32" cy="32" r="18" fill="currentColor" opacity="0.2"></circle>
+                  <path d="M32 18v14l10 6" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <h3 id="service-3-title">Estrategia continua</h3>
+              <p>Iteramos con datos reales para que cada versión sea mejor que la anterior.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Demo -->
+      <section class="section section--demo" id="demo">
+        <div class="container demo__grid">
+          <div class="demo__intro">
+            <p class="eyebrow">Demo interactiva</p>
+            <h2>Una vista previa del panel operativo en acción.</h2>
+            <p>
+              Explora una simulación de control con métricas, estados y una experiencia clara para equipos modernos.
+            </p>
+            <button class="button button--primary demo__open" type="button">Probar demo</button>
+          </div>
+
+          <div class="demo__surface" role="group" aria-label="Simulación de panel">
+            <div class="demo__toolbar">
+              <span class="demo__dot"></span>
+              <span class="demo__dot"></span>
+              <span class="demo__dot"></span>
+            </div>
+            <div class="demo__panel">
+              <div class="demo__panel-top">
+                <div>
+                  <p class="demo__label">Panel central</p>
+                  <h3>Flujo de trabajo</h3>
+                </div>
+                <div class="demo__chip-group" role="tablist" aria-label="Opciones demo">
+                  <button class="demo__chip is-active" type="button" data-target="metric-1">Optimización</button>
+                  <button class="demo__chip" type="button" data-target="metric-2">Ritmo</button>
+                  <button class="demo__chip" type="button" data-target="metric-3">Seguridad</button>
+                </div>
+              </div>
+
+              <div class="demo__metrics">
+                <div class="demo__metric is-active" id="metric-1">
+                  <p class="demo__metric-label">Tareas manuales</p>
+                  <strong class="demo__metric-value">-70%</strong>
+                  <span>Reducción con automatización</span>
+                </div>
+                <div class="demo__metric" id="metric-2">
+                  <p class="demo__metric-label">Tiempo de respuesta</p>
+                  <strong class="demo__metric-value">2.4x</strong>
+                  <span>Más velocidad en cada ciclo</span>
+                </div>
+                <div class="demo__metric" id="metric-3">
+                  <p class="demo__metric-label">Cobertura de riesgo</p>
+                  <strong class="demo__metric-value">99.8%</strong>
+                  <span>Protección continua y auditada</span>
+                </div>
+              </div>
+
+              <svg class="demo__chart" viewBox="0 0 320 120" role="img" aria-label="Gráfica de tendencias">
+                <path d="M10 98C42 78 60 62 86 64C112 66 122 88 148 84C170 80 184 56 214 54C238 52 258 70 310 26" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round"></path>
+                <circle cx="86" cy="64" r="7" fill="var(--accent-2)"></circle>
+                <circle cx="214" cy="54" r="7" fill="var(--accent-2)"></circle>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Características -->
+      <section class="section section--features">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Características</p>
+            <h2>Valor claro, sistema preparado para crecer.</h2>
+          </div>
+          <div class="features-list">
+            <article class="feature-item">
+              <div class="feature-item__icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M12 26 24 14l12 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M18 24v12h12V24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Escalabilidad inmediata</h3>
+                <p>Reduce tareas manuales hasta 70% con orquestación limpia.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-item__icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <circle cx="24" cy="24" r="14" fill="none" stroke="currentColor" stroke-width="3"></circle>
+                  <path d="M24 12v12l8 4" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Rendimiento real</h3>
+                <p>Optimización continua para tiempos de carga más cortos.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-item__icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <rect x="10" y="12" width="28" height="24" rx="6" fill="none" stroke="currentColor" stroke-width="3"></rect>
+                  <path d="M16 20h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Visualización clara</h3>
+                <p>Presenta información crítica con legibilidad y orden.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-item__icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M14 28 22 20l6 6 10-12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+                  <path d="M12 34h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Decisiones más ágiles</h3>
+                <p>Tu equipo prioriza con mejor contexto y menos fricción.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-item__icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M16 20c0-4 3-7 8-7s8 3 8 7c0 4-2 6-4 8l-4 4-4-4c-2-2-4-4-4-8Z" fill="none" stroke="currentColor" stroke-width="3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Experiencia humana</h3>
+                <p>Diseño premium sin perder cercanía ni claridad de mensaje.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-item__icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M15 26h18M15 20h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                  <rect x="12" y="12" width="24" height="24" rx="7" fill="none" stroke="currentColor" stroke-width="3"></rect>
+                </svg>
+              </div>
+              <div>
+                <h3>Seguridad desde el inicio</h3>
+                <p>Preparado para operar con confianza y cumplimiento.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="section section--pricing" id="pricing">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Planes</p>
+            <h2>Elige el ritmo que mejor encaja con tu etapa.</h2>
+          </div>
+
+          <div class="pricing__toggle" role="tablist" aria-label="Selector de facturación">
+            <button class="pricing__pill is-active" data-billing="monthly" type="button">Mensual</button>
+            <button class="pricing__pill" data-billing="annual" type="button">Anual</button>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card">
+              <p class="pricing-card__name">Starter</p>
+              <div class="pricing-card__price" data-monthly="29" data-annual="24">
+                <span class="price-value">29</span>
+                <span class="price-unit">/mes</span>
+              </div>
+              <ul>
+                <li>1 proyecto activo</li>
+                <li>Soporte estándar</li>
+                <li>Panel básico</li>
+              </ul>
+              <a class="button button--ghost" href="#contact">Elegir Starter</a>
+            </article>
+
+            <article class="pricing-card pricing-card--featured">
+              <p class="pricing-card__name">Pro</p>
+              <div class="pricing-card__price" data-monthly="79" data-annual="64">
+                <span class="price-value">79</span>
+                <span class="price-unit">/mes</span>
+              </div>
+              <ul>
+                <li>Hasta 5 proyectos</li>
+                <li>Integraciones avanzadas</li>
+                <li>Alertas automáticas</li>
+              </ul>
+              <a class="button button--primary" href="#contact">Elegir Pro</a>
+            </article>
+
+            <article class="pricing-card">
+              <p class="pricing-card__name">Enterprise</p>
+              <div class="pricing-card__price" data-monthly="149" data-annual="119">
+                <span class="price-value">149</span>
+                <span class="price-unit">/mes</span>
+              </div>
+              <ul>
+                <li>Multiples equipos</li>
+                <li>Seguridad avanzada</li>
+                <li>Gestión dedicada</li>
+              </ul>
+              <a class="button button--ghost" href="#contact">Hablar con ventas</a>
+            </article>
+          </div>
+          <p class="pricing__note">Precios estimativos. Sujetos a cambios según alcance o implementación.</p>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section class="section section--contact" id="contact">
+        <div class="container contact__grid">
+          <div class="contact__content">
+            <p class="eyebrow">Contacto</p>
+            <h2>Listos para dar el siguiente paso.</h2>
+            <p>Habla con nuestro equipo y descubre cómo acelerar tu operación con una solución simple y potente.</p>
+            <div class="contact__links">
+              <a href="mailto:hola@brandname.dev">hola@brandname.dev</a>
+              <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+          <form class="contact-form" novalidate>
+            <div class="field-group">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" />
+              <p class="field-error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
+              <p class="field-error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="company">Empresa</label>
+              <input id="company" name="company" type="text" autocomplete="organization" required aria-describedby="company-error" />
+              <p class="field-error" id="company-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button class="button button--primary contact-form__submit" type="submit">
+              <span class="submit-label">Enviar</span>
+              <span class="submit-spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <div>
+          <a class="brand brand--footer" href="#home" aria-label="BrandName inicio">
+            <svg class="brand__mark" viewBox="0 0 120 32" role="img" aria-label="BrandName">
+              <rect x="2" y="2" width="28" height="28" rx="8" fill="currentColor"></rect>
+              <path d="M10 10h12v12H10z" fill="#ffffff"></path>
+              <text x="62" y="20" class="brand__text">BrandName</text>
+            </svg>
+          </a>
+          <p>Diseño, velocidad y claridad para equipos que quieren crecer.</p>
+        </div>
+        <div class="footer__links">
+          <a href="#services">Servicios</a>
+          <a href="#demo">Demo</a>
+          <a href="#contact">Contacto</a>
+        </div>
+        <div class="footer__socials" aria-label="Redes sociales">
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5a1.56 1.56 0 1 0 0-3.12 1.56 1.56 0 0 0 0 3.12ZM5.5 9.75h2.88V18H5.5zM10.75 9.75h2.76v1.12h.04c.38-.72 1.32-1.48 2.72-1.48 2.9 0 3.43 1.9 3.43 4.38V18h-2.88v-7.37c0-1.76-.03-4.02-2.45-4.02-2.45 0-2.83 1.91-2.83 3.9V18H10.75z"></path></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .75A11.25 11.25 0 0 0 8.14 22.7c.56.1.77-.24.77-.54v-2.18c-3.14.68-3.8-1.34-3.8-1.34-.52-1.31-1.27-1.66-1.27-1.66-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.72-1.54-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.46.11-3.04 0 0 .95-.3 3.12 1.16a10.8 10.8 0 0 1 5.68 0c2.17-1.46 3.12-1.16 3.12-1.16.61 1.58.23 2.75.11 3.04.72.79 1.16 1.8 1.16 3.03 0 4.32-2.64 5.27-5.15 5.55.41.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__meta">
+        <p>© <span id="year"></span> BrandName. Todos los derechos reservados.</p>
+        <p>Política de privacidad • Términos</p>
+      </div>
+    </footer>
+
+    <div class="modal" id="demo-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Demo interactiva">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__card">
+        <button class="modal__close" type="button" aria-label="Cerrar modal" data-close-modal>×</button>
+        <svg class="modal__svg" viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="92" fill="none" stroke="var(--accent)" stroke-width="10"></circle>
+          <path class="modal__path" d="M76 120c12-22 34-36 60-36 26 0 46 14 58 42" fill="none" stroke="var(--accent-2)" stroke-width="10" stroke-linecap="round"></path>
+        </svg>
+        <h3>Demo lista para explorar</h3>
+        <p>Esta vista muestra cómo el panel responde con interacción, claridad y movimiento.</p>
+      </div>
+    </div>
+
+    <div class="toast" id="form-toast" role="status" aria-live="polite"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

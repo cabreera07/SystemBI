@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservas | Workspace Pro</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Workspace Pro</a>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="reservas.html">Reservas</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <button class="theme-toggle" aria-pressed="false" type="button">Modo oscuro</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Reservas</p>
+          <h1>Agenda reuniones y sincroniza con Google Calendar.</h1>
+          <p class="hero-copy">Formulario con validación de horarios, comprobación de disponibilidad y mensajes claros de error.</p>
+        </div>
+      </section>
+
+      <section class="reservation-panel">
+        <div class="container reservation-grid">
+          <div class="reservation-instructions">
+            <h2>Reserva tu demo técnica</h2>
+            <p>Selecciona fecha y hora, luego revisa el resultado. Si tu OAuth de Google no está configurado, se guardará localmente como prueba de concepto.</p>
+            <ul>
+              <li>Validación de horarios de 08:00 a 18:00.</li>
+              <li>Chequeo de reserva duplicada local.</li>
+              <li>Flujo preparado para Google Calendar API.</li>
+            </ul>
+          </div>
+
+          <form class="reservation-form" novalidate>
+            <div class="field-group">
+              <label for="reservation-name">Nombre</label>
+              <input id="reservation-name" name="reservation-name" type="text" autocomplete="name" required />
+              <p class="field-error" id="reservation-name-error"></p>
+            </div>
+            <div class="field-group">
+              <label for="reservation-email">Correo</label>
+              <input id="reservation-email" name="reservation-email" type="email" autocomplete="email" required />
+              <p class="field-error" id="reservation-email-error"></p>
+            </div>
+            <div class="field-group-inline">
+              <div class="field-group">
+                <label for="reservation-date">Fecha</label>
+                <input id="reservation-date" name="reservation-date" type="date" required />
+                <p class="field-error" id="reservation-date-error"></p>
+              </div>
+              <div class="field-group">
+                <label for="reservation-time">Hora</label>
+                <input id="reservation-time" name="reservation-time" type="time" required />
+                <p class="field-error" id="reservation-time-error"></p>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="reservation-service">Tipo de sesión</label>
+              <select id="reservation-service" name="reservation-service" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="Plan estratégico">Plan estratégico</option>
+                <option value="Soporte técnico">Soporte técnico</option>
+                <option value="Integración avanzada">Integración avanzada</option>
+              </select>
+              <p class="field-error" id="reservation-service-error"></p>
+            </div>
+            <div class="field-group">
+              <label for="reservation-notes">Notas</label>
+              <textarea id="reservation-notes" name="reservation-notes" rows="4"></textarea>
+              <p class="field-error" id="reservation-notes-error"></p>
+            </div>
+            <button class="button button-primary reservation-form__submit" type="submit">
+              <span class="reservation-submit-label">Reservar</span>
+              <span class="reservation-submit-spinner" aria-hidden="true"></span>
+            </button>
+            <p class="reservation-status" id="reservation-status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>Workspace Pro — Sistemas inteligentes para empresas.</p>
+        <p><a href="contacto.html">Contacta para una demo</a></p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

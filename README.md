@@ -5,6 +5,10 @@
 - Hero full screen con gradiente animado y SVG abstracto.
 - Secciones de servicios, demo, características, pricing, contacto y footer.
 - Animaciones suaves con GSAP, microinteracciones con CSS y validación de formulario.
+- Nuevo subproyecto multipágina en `project/` para presentaciones de sistemas, reservas y Google Workspace.
+
+## Subproyecto multipágina
+El directorio `project/` contiene una versión independiente con navegación multi-página, modo oscuro radical, formularios de reserva y contacto, y gráficos SVG estáticos.
 
 ## Cómo editar textos y contenidos
 - Cambia los textos principales desde [index.html](index.html).

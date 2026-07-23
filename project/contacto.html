@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Workspace Pro</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Workspace Pro</a>
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="reservas.html">Reservas</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <button class="theme-toggle" aria-pressed="false" type="button">Modo oscuro</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Contacto</p>
+          <h1>¿Listo para impulsar tu proyecto con sistemas reales?</h1>
+          <p class="hero-copy">Envía tu consulta y recibe una propuesta de implementación y un roadmap de integración.</p>
+        </div>
+      </section>
+
+      <section class="contact-panel">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h2>Conecta con nuestro equipo</h2>
+            <p>Nos especializamos en soluciones con Google Workspace, automatización y plataformas de gestión.</p>
+            <div class="contact-card">
+              <strong>Email:</strong>
+              <a href="mailto:hola@workspacepro.dev">hola@workspacepro.dev</a>
+            </div>
+            <div class="contact-card">
+              <strong>Teléfono:</strong>
+              <a href="tel:+34123456789">+34 123 456 789</a>
+            </div>
+          </div>
+          <form class="contact-form" novalidate>
+            <div class="field-group">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+              <p class="field-error" id="name-error"></p>
+            </div>
+            <div class="field-group">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+              <p class="field-error" id="email-error"></p>
+            </div>
+            <div class="field-group">
+              <label for="empresa">Empresa</label>
+              <input id="empresa" name="empresa" type="text" autocomplete="organization" required />
+              <p class="field-error" id="empresa-error"></p>
+            </div>
+            <div class="field-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+              <p class="field-error" id="mensaje-error"></p>
+            </div>
+            <button class="button button-primary contact-form__submit" type="submit">
+              <span class="submit-label">Enviar consulta</span>
+              <span class="submit-spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>Workspace Pro — Sistemas inteligentes para empresas.</p>
+        <p><a href="index.html">Regresar al inicio</a></p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
